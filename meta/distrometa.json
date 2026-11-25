@@ -1,0 +1,6 @@
+{
+  "$schema": "file:///C:/nebula-root/schemas/DistroMetaSchema.schema.json",
+  "meta": {
+    "rss": "https://j1w0o.github.io/asdf-modpack/news.xml"
+  }
+}

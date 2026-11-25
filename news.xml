@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>ASDF 서버 소식</title>
+  <link>#</link>
+  <description>ASDF 서버 공지</description>
+  <item>
+    <title>서버 오픈 안내</title>
+    <link>#</link>
+    <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
+    <dc:creator>ASDF 운영진</dc:creator>
+    <content:encoded><![CDATA[<p>서버 오픈: 12월 언젠가!</p>]]></content:encoded>
+  </item>
+</channel>
+</rss>
