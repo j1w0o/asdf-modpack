@@ -427,6 +427,16 @@
           ]
         },
         {
+          "id": "generated.forgemod:adventurer_skills:1.3@jar",
+          "name": "Adventurer Skills",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 13516,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/adventurerskills-EN-1.3-1.20.1-forge.jar",
+            "MD5": "2a40c0e62a9d939c011030d75a902f17"
+          }
+        },
+        {
           "id": "moe.plushie.armourers_workshop.init.platform:armourers_workshop:2.1.4@jar",
           "name": "Armourer's Workshop",
           "type": "ForgeMod",
@@ -444,6 +454,36 @@
             "size": 64187,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/coroutil-forge-1.20.1-1.3.7.jar",
             "MD5": "6fb9ccbe8c05c1da61c224d1127e9643"
+          }
+        },
+        {
+          "id": "com.simibubi:create:6.0.8@jar",
+          "name": "Create",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 19170905,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/create-1.20.1-6.0.8.jar",
+            "MD5": "6ebc5c57638c1678359eac65b924c310"
+          }
+        },
+        {
+          "id": "team.creative:creativecore:2.12.42@jar",
+          "name": "CreativeCore",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1144767,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+            "MD5": "d710da2fa2ca49cc560a444de501b5e2"
+          }
+        },
+        {
+          "id": "top.theillusivec4:curios:5.14.1+1.20.1@jar",
+          "name": "Curios API",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 398066,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/curios-forge-5.14.1+1.20.1.jar",
+            "MD5": "2fdcc97cbc66c4b2492b407c792e7159"
           }
         },
         {
@@ -477,6 +517,56 @@
           }
         },
         {
+          "id": "vectorwing.farmersdelight:farmersdelight:1.20.1-1.3.4@jar",
+          "name": "Farmer's Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3311051,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/FarmersDelight-1.20.1-1.3.4.jar",
+            "MD5": "a61302a31849ad9c37c6ac6e59268b75"
+          }
+        },
+        {
+          "id": "software.bernie.example:geckolib:4.8.5@jar",
+          "name": "GeckoLib 4",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1044857,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/geckolib-forge-1.20.1-4.8.5.jar",
+            "MD5": "7a60c77fd7733b959ff5302b2c508519"
+          }
+        },
+        {
+          "id": "io.redspace.ironslib:irons_lib:1.20.1-2.4.0@jar",
+          "name": "Iron's Lib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1152936,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/irons_lib-1.20.1-2.4.0.jar",
+            "MD5": "07948869e2ec79932dfc7556037606dd"
+          }
+        },
+        {
+          "id": "io.redspace.ironsspellbooks:irons_spellbooks:1.20.1-3.16.4@jar",
+          "name": "Iron's Spells 'n Spellbooks",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 15553271,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/irons_spellbooks-1.20.1-3.16.4.jar",
+            "MD5": "8eae33d94c982a0ed791c89ccc61c2fa"
+          }
+        },
+        {
+          "id": "com.inolia_zaicek:irons_spells_delight:1.1.52@jar",
+          "name": "Iron's Spell's Delight",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 859419,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/irons_spells_delight-1.1.52.jar",
+            "MD5": "c19d1b0477b913be15e38b01f5566c07"
+          }
+        },
+        {
           "id": "com.mcwfurnitures.kikoz:mcwfurnitures:3.4.1@jar",
           "name": "Macaw's Furniture",
           "type": "ForgeMod",
@@ -494,6 +584,56 @@
             "size": 181437,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
             "MD5": "46f8554181d4d240075ea4919d01fd01"
+          }
+        },
+        {
+          "id": "net.puffish.attributesmod.main:puffish_attributes:0.8.4@jar",
+          "name": "Pufferfish's Attributes",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 237960,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/puffish_attributes-0.8.4-1.20-forge.jar",
+            "MD5": "812cdbe7117e6a522ecbd1454c80a682"
+          }
+        },
+        {
+          "id": "net.puffish.skillsmod.main:puffish_skills:0.19.2@jar",
+          "name": "Pufferfish's Skills",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 646512,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/puffish_skills-0.19.2-1.20-forge.jar",
+            "MD5": "cb96a929d147a63c7e63be1be1fcacad"
+          }
+        },
+        {
+          "id": "me.srrapero720:waterframes:2.1.22@jar",
+          "name": "WaterFrames",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 255481,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+            "MD5": "595a2467900abcdf00b3059c56fc0d0f"
+          }
+        },
+        {
+          "id": "org.watermedia.bootstrap:watermedia:3.0.2@jar",
+          "name": "WaterMedia",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3390417,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia-3.0.2.jar",
+            "MD5": "1747a90907dfb6590e577e81f675ad5d"
+          }
+        },
+        {
+          "id": "me.srrapero720:watervision:0.1.0-alpha@jar",
+          "name": "WaterVision",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 82079,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
+            "MD5": "c934bcbabeb242ce7da79e3f16d1406c"
           }
         },
         {

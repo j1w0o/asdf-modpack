@@ -1,0 +1,12 @@
+[
+  {
+    "id": "org.watermedia:watermedia_binaries:3.0.1@jar",
+    "name": "WaterMedia Binaries",
+    "type": "ForgeMod",
+    "artifact": {
+      "size": 152313121,
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/HTKcN2sw/watermedia_binaries-3.0.1.jar",
+      "MD5": "d3b912a8372a9df24d01c53938961955"
+    }
+  }
+]
