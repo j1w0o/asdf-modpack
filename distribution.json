@@ -645,6 +645,16 @@
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watut-forge-1.20.1-1.2.3.jar",
             "MD5": "345d3ecdf94dffaa0e3ba55538c65f80"
           }
+        },
+        {
+          "id": "org.watermedia:watermedia_binaries:3.0.1@jar",
+          "name": "WaterMedia Binaries",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 152313121,
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/HTKcN2sw/watermedia_binaries-3.0.1.jar",
+            "MD5": "d3b912a8372a9df24d01c53938961955"
+          }
         }
       ]
     }
