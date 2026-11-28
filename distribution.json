@@ -607,13 +607,13 @@
           }
         },
         {
-          "id": "me.srrapero720:waterframes:2.1.22@jar",
+          "id": "me.srrapero720:waterframes:2.2.0-beta.6@jar",
           "name": "WaterFrames",
           "type": "ForgeMod",
           "artifact": {
-            "size": 255481,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
-            "MD5": "595a2467900abcdf00b3059c56fc0d0f"
+            "size": 254851,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/waterframes-FORGE-mc1.20.1-v2.2.0-beta.6.jar",
+            "MD5": "521fc4f3e0d4000d9edb183772162f00"
           }
         },
         {
@@ -624,16 +624,6 @@
             "size": 3390417,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia-3.0.2.jar",
             "MD5": "1747a90907dfb6590e577e81f675ad5d"
-          }
-        },
-        {
-          "id": "me.srrapero720:watervision:0.1.0-alpha@jar",
-          "name": "WaterVision",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 82079,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watervision-FG-mc1.20.1-v0.1.0-alpha.jar",
-            "MD5": "c934bcbabeb242ce7da79e3f16d1406c"
           }
         },
         {
