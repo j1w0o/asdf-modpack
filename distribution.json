@@ -617,6 +617,16 @@
           }
         },
         {
+          "id": "org.tastytrash.spatialgui.client:spatial_gui:1.12.0-hotfix@jar",
+          "name": "Spatial GUI",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 952632,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/spatial-gui-1.12.0-hotfix+1.20.1-forge.jar",
+            "MD5": "9ab2d32315a907b5be4298cde656e212"
+          }
+        },
+        {
           "id": "me.srrapero720:waterframes:2.2.0-beta.6@jar",
           "name": "WaterFrames",
           "type": "ForgeMod",
@@ -644,6 +654,16 @@
             "size": 435496,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watut-forge-1.20.1-1.2.3.jar",
             "MD5": "345d3ecdf94dffaa0e3ba55538c65f80"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.6.6+1.20.1-forge@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1105891,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+            "MD5": "2437cb642e24726a83f864e345f24479"
           }
         },
         {
