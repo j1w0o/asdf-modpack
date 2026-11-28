@@ -647,13 +647,13 @@
           }
         },
         {
-          "id": "org.watermedia.bootstrap:watermedia:3.0.2@jar",
+          "id": "org.watermedia.bootstrap:watermedia:3.0.0.21@jar",
           "name": "WaterMedia",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3390417,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia-3.0.2.jar",
-            "MD5": "1747a90907dfb6590e577e81f675ad5d"
+            "size": 3201494,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia-3.0.0.21.jar",
+            "MD5": "7c0b4f854b21c2ae676f8a54b372ca44"
           }
         },
         {
