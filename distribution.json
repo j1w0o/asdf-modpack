@@ -637,23 +637,33 @@
           }
         },
         {
-          "id": "me.srrapero720:waterframes:2.2.0-beta.6@jar",
+          "id": "me.srrapero720:waterframes:2.1.22@jar",
           "name": "WaterFrames",
           "type": "ForgeMod",
           "artifact": {
-            "size": 254851,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/waterframes-FORGE-mc1.20.1-v2.2.0-beta.6.jar",
-            "MD5": "521fc4f3e0d4000d9edb183772162f00"
+            "size": 255481,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/waterframes-FORGE-mc1.20.1-v2.1.22.jar",
+            "MD5": "595a2467900abcdf00b3059c56fc0d0f"
           }
         },
         {
-          "id": "org.watermedia.bootstrap:watermedia:3.0.0.23@jar",
+          "id": "org.watermedia.youtube.loaders:watermedia_youtube_plugin:2.1.2@jar",
+          "name": "WaterMedia YT Plugin",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3830072,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia_youtube_plugin-2.1.2.jar",
+            "MD5": "5b0ed7502f1d3c0553e6d536d5a74d4a"
+          }
+        },
+        {
+          "id": "org.watermedia.loaders:watermedia:2.1.37@jar",
           "name": "WaterMedia",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3625444,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia-3.0.0.23.jar",
-            "MD5": "871268b5fe32a865ff3d2ce129e73877"
+            "size": 37046674,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/watermedia-2.1.37.jar",
+            "MD5": "4a09ad3ea22ad258802605b8aa929bbd"
           }
         },
         {
@@ -674,16 +684,6 @@
             "size": 1105891,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
             "MD5": "2437cb642e24726a83f864e345f24479"
-          }
-        },
-        {
-          "id": "org.watermedia:watermedia_binaries:3.0.0.6@jar",
-          "name": "WaterMedia Binaries",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 143725808,
-            "url": "https://mediafilez.forgecdn.net/files/8519/58/watermedia_binaries-3.0.0.6.jar",
-            "MD5": "2194660cda6d3ac9fc9dbbc70620cd7a"
           }
         }
       ]
