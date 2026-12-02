@@ -437,6 +437,16 @@
           }
         },
         {
+          "id": "com.github.alexthe666:alexsmobs:1.22.9@jar",
+          "name": "Alex's Mobs",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 26350793,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/alexsmobs-1.22.9.jar",
+            "MD5": "504050d1f2e2c3019b6f53377ca354c6"
+          }
+        },
+        {
           "id": "moe.plushie.armourers_workshop.init.platform:armourers_workshop:2.1.4@jar",
           "name": "Armourer's Workshop",
           "type": "ForgeMod",
@@ -454,6 +464,16 @@
             "size": 19953,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfhud-1.0.0.jar",
             "MD5": "10109ef8a769d3441e75956b07062912"
+          }
+        },
+        {
+          "id": "com.github.alexthe666:citadel:2.6.3@jar",
+          "name": "Citadel",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 3185275,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/citadel-2.6.3-1.20.1.jar",
+            "MD5": "da80c09b998d829b6d580e5be76dcc7b"
           }
         },
         {
