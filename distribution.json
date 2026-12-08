@@ -477,6 +477,16 @@
           }
         },
         {
+          "id": "kr.asdf.meat:asdfmeat:1.0.0@jar",
+          "name": "ASDF Meat",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 8204,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmeat-1.0.0.jar",
+            "MD5": "30d746313c8773615eb11b775de0df9e"
+          }
+        },
+        {
           "id": "net.mcreator:butchery:5.3.1@jar",
           "name": "Butchery",
           "type": "ForgeMod",
