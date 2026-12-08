@@ -477,6 +477,16 @@
           }
         },
         {
+          "id": "net.mcreator:butchery:5.3.1@jar",
+          "name": "Butchery",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 18734666,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/butchery-5.3.1-forge-1.20.1.jar",
+            "MD5": "a5f3b43ab3e4c8469906a282f017290f"
+          }
+        },
+        {
           "id": "com.github.alexthe666:citadel:2.6.3@jar",
           "name": "Citadel",
           "type": "ForgeMod",
