@@ -481,9 +481,9 @@
           "name": "ASDF Meat",
           "type": "ForgeMod",
           "artifact": {
-            "size": 8204,
+            "size": 9864,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmeat-1.0.0.jar",
-            "MD5": "30d746313c8773615eb11b775de0df9e"
+            "MD5": "d8f8dc571178687fbbb9b911c395bc62"
           }
         },
         {
