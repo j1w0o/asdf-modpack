@@ -467,6 +467,16 @@
           }
         },
         {
+          "id": "kr.asdf.meat:asdfbutcher:1.0.0@jar",
+          "name": "ASDF 도축",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 46242,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfbutcher-1.0.0.jar",
+            "MD5": "32c1f71577333fa58389260573802309"
+          }
+        },
+        {
           "id": "kr.asdf.hud:asdfhud:1.0.0@jar",
           "name": "ASDF HUD",
           "type": "ForgeMod",
@@ -474,16 +484,6 @@
             "size": 19953,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfhud-1.0.0.jar",
             "MD5": "10109ef8a769d3441e75956b07062912"
-          }
-        },
-        {
-          "id": "kr.asdf.meat:asdfmeat:1.0.0@jar",
-          "name": "ASDF Meat",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 9864,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmeat-1.0.0.jar",
-            "MD5": "d8f8dc571178687fbbb9b911c395bc62"
           }
         },
         {
