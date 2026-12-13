@@ -481,9 +481,9 @@
           "name": "ASDF HUD",
           "type": "ForgeMod",
           "artifact": {
-            "size": 70262,
+            "size": 75256,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfhud-1.0.0.jar",
-            "MD5": "0c4d077d4173192e6d11c426651a1010"
+            "MD5": "3ec70dce827e6dd6b93587e1e308b5d2"
           }
         },
         {
