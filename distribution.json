@@ -491,9 +491,9 @@
           "name": "ASDF SimMang",
           "type": "ForgeMod",
           "artifact": {
-            "size": 38875,
+            "size": 38879,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfsim-1.0.0.jar",
-            "MD5": "5e784c1e036cbd7cb8c7ee08e33698d7"
+            "MD5": "7e049b3118c71cc0ac85aef51db0db24"
           }
         },
         {
