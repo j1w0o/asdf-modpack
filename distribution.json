@@ -481,9 +481,9 @@
           "name": "ASDF HUD",
           "type": "ForgeMod",
           "artifact": {
-            "size": 125946,
+            "size": 134625,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfhud-1.0.0.jar",
-            "MD5": "a59f411337071e256e530eab0af0b52f"
+            "MD5": "4750acabc1d4084f9b77b01791b6ef30"
           }
         },
         {
@@ -764,6 +764,16 @@
             "size": 1105891,
             "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
             "MD5": "2437cb642e24726a83f864e345f24479"
+          }
+        },
+        {
+          "id": "kr.asdf.aether:asdfmage:0.1.0@jar",
+          "name": "ASDF Aether",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1705541,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmage-0.1.0.jar",
+            "MD5": "fef59b179b31c6595f89225bc0473c90"
           }
         }
       ]
