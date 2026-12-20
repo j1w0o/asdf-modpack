@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "com.lightning.northstar:northstar:0.6.6+1.20.1@jar",
+    "name": "Northstar Redux",
+    "type": "ForgeMod",
+    "artifact": {
+      "size": 11662149,
+      "url": "https://cdn.modrinth.com/data/UZiq3QVW/versions/EdDubVYd/Northstar-0.6.6%2B1.20.1.jar",
+      "MD5": "82ed85cfeb70382c89feddce4462c3ef"
+    }
+  },
+  {
+    "id": "de.maxhenkel.voicechat:voicechat:1.20.1-2.6.28@jar",
+    "name": "Simple Voice Chat",
+    "type": "ForgeMod",
+    "artifact": {
+      "size": 4941883,
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/mAMFHnLd/voicechat-forge-1.20.1-2.6.28.jar",
+      "MD5": "9689f50d3e7c3814f0293e884f3062f4"
+    }
+  }
+]
