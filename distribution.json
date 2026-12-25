@@ -507,6 +507,26 @@
           }
         },
         {
+          "id": "asdf.fx:asdffx:1.0.0@jar",
+          "name": "ASDF 전직 연출",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 198918,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.0.0.jar",
+            "MD5": "f21c0e300d1ee406b92c0751cffc5152"
+          }
+        },
+        {
+          "id": "asdf.jobui:asdfjobui:1.1.0@jar",
+          "name": "ASDF 직업 수첩",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 4713,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfjobui-1.1.0.jar",
+            "MD5": "40129a241ced94e3ea1ba6f681fd4064"
+          }
+        },
+        {
           "id": "net.mcreator:butchery:5.3.1@jar",
           "name": "Butchery",
           "type": "ForgeMod",
