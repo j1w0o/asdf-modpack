@@ -517,13 +517,13 @@
           }
         },
         {
-          "id": "asdf.jobui:asdfjobui:1.1.1@jar",
+          "id": "asdf.jobui:asdfjobui:1.1.2@jar",
           "name": "ASDF 직업 수첩",
           "type": "ForgeMod",
           "artifact": {
-            "size": 4798,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfjobui-1.1.1.jar",
-            "MD5": "2a10c8df21d0e0f003b45813dbdd3dd6"
+            "size": 4898,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfjobui-1.1.2.jar",
+            "MD5": "8761b7d197ec4a052d38d89ab9745447"
           }
         },
         {
