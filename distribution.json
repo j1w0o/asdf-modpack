@@ -507,13 +507,13 @@
           }
         },
         {
-          "id": "asdf.fx:asdffx:1.6.0@jar",
+          "id": "asdf.fx:asdffx:1.6.1@jar",
           "name": "ASDF 전직 연출",
           "type": "ForgeMod",
           "artifact": {
-            "size": 295909,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.6.0.jar",
-            "MD5": "1d8593b3c279a6fbc884ac2070f5a9f9"
+            "size": 296924,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.6.1.jar",
+            "MD5": "9729e20b73483e9af4bcecb0d51cce70"
           }
         },
         {
@@ -527,13 +527,13 @@
           }
         },
         {
-          "id": "asdf.jobui:asdfjobui:1.1.2@jar",
+          "id": "asdf.jobui:asdfjobui:1.1.3@jar",
           "name": "ASDF 직업 수첩",
           "type": "ForgeMod",
           "artifact": {
-            "size": 4898,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfjobui-1.1.2.jar",
-            "MD5": "8761b7d197ec4a052d38d89ab9745447"
+            "size": 4913,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfjobui-1.1.3.jar",
+            "MD5": "fae517c2f6dff2461cb0f27457c9b448"
           }
         },
         {
