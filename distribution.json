@@ -517,13 +517,13 @@
           }
         },
         {
-          "id": "asdf.musa:asdfmusa:1.2.2@jar",
+          "id": "asdf.musa:asdfmusa:1.2.3@jar",
           "name": "ASDF 무사",
           "type": "ForgeMod",
           "artifact": {
-            "size": 491225,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmusa-1.2.2.jar",
-            "MD5": "43818bc27995f0ced80cb87080b75d12"
+            "size": 491229,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmusa-1.2.3.jar",
+            "MD5": "4020bddad838ead7bfb93057f7712bef"
           }
         },
         {
