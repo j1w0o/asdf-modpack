@@ -507,13 +507,13 @@
           }
         },
         {
-          "id": "asdf.fx:asdffx:1.13.0@jar",
+          "id": "asdf.fx:asdffx:1.13.1@jar",
           "name": "ASDF 전직 연출",
           "type": "ForgeMod",
           "artifact": {
-            "size": 440054,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.13.0.jar",
-            "MD5": "94f3c6ea0e8908664713fc088d889317"
+            "size": 440080,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.13.1.jar",
+            "MD5": "ef9e689326a572fa169d5c8d919a79ec"
           }
         },
         {
