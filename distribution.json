@@ -507,23 +507,23 @@
           }
         },
         {
-          "id": "asdf.fx:asdffx:1.15.0@jar",
+          "id": "asdf.fx:asdffx:1.15.1@jar",
           "name": "ASDF 전직 연출",
           "type": "ForgeMod",
           "artifact": {
-            "size": 3033489,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.15.0.jar",
-            "MD5": "cc929b18c05a56ec1c2e5fa1ccc540c2"
+            "size": 3034729,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdffx-1.15.1.jar",
+            "MD5": "be55d7ba0f4167ff56b723bc41c433f7"
           }
         },
         {
-          "id": "asdf.musa:asdfmusa:1.2.8@jar",
+          "id": "asdf.musa:asdfmusa:1.2.9@jar",
           "name": "ASDF 무사",
           "type": "ForgeMod",
           "artifact": {
-            "size": 666325,
-            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmusa-1.2.8.jar",
-            "MD5": "15a77797b29e67635982782efd4e082a"
+            "size": 661204,
+            "url": "https://j1w0o.github.io/asdf-modpack/servers/myserver-1.20.1/forgemods/required/asdfmusa-1.2.9.jar",
+            "MD5": "495c96541e128419f7bd892d5f7535f7"
           }
         },
         {
